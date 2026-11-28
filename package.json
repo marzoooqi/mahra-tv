@@ -1,0 +1,11 @@
+{
+  "name": "mahra-tv",
+  "appName": "Mahra TV",
+  "version": "1.0.0",
+  "description": "Home screen for our living room TV. Opens a page served by our home server on the local network.",
+  "packageType": "mods",
+  "websiteURL": "http://192.168.0.56:8088/",
+  "main": "mods.js",
+  "keys": ["ColorF0Red", "ColorF1Green", "ColorF2Yellow", "ColorF3Blue"],
+  "license": "MIT"
+}
